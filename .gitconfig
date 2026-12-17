@@ -1,6 +1,7 @@
 [core]
 # cspell:ignore dmisu gpgsign reflog reflogs signingkey ntgi dnafk
 excludesFile = ~/.gitignore
+quotePath = false
 [user]
 email = root@localhost
 name = root
